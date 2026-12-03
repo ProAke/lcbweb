@@ -6,7 +6,7 @@ import assert from 'node:assert/strict'
 const script='scripts/import-content.mjs'
 const run=(...args)=>spawnSync(process.execPath,[script,...args],{encoding:'utf8'})
 assert.match(execFileSync(process.execPath,[script,'--reference','--dry-run'],{encoding:'utf8'}),/Validated 10 records; status: draft/)
-assert.equal(run('--file','data/legacy-products-page-1.csv','--dry-run').status,0)
+assert.equal(run('--file','data/import-template.csv','--dry-run').status,0)
 const dir=mkdtempSync(join(tmpdir(),'lcb-import-'))
 try {
  const file=join(dir,'test.json')

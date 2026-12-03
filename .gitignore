@@ -4,3 +4,6 @@ node_modules
 .env
 .data
 coverage
+# Media and legacy datasets are managed outside Git
+/public/images/
+/data/legacy-products-page-1.csv
