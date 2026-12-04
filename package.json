@@ -11,7 +11,8 @@
     "db:admin": "node scripts/create-admin.mjs",
     "test:smoke": "node tests/smoke.mjs",
     "db:import": "node scripts/import-content.mjs",
-    "test:import": "node tests/import.mjs"
+    "test:import": "node tests/import.mjs",
+    "test:media": "node tests/media.mjs"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",
